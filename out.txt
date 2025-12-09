@@ -1,0 +1,17 @@
+DatasetDict({
+    train: Dataset({
+        features: ['text', 'aux', 'aspect', 'implicit_flag', 'input_ids', 'token_type_ids', 'attention_mask', 'labels'],
+        num_rows: 18591
+    })
+    validation: Dataset({
+        features: ['text', 'aux', 'aspect', 'implicit_flag', 'input_ids', 'token_type_ids', 'attention_mask', 'labels'],
+        num_rows: 3984
+    })
+    test: Dataset({
+        features: ['text', 'aux', 'aspect', 'implicit_flag', 'input_ids', 'token_type_ids', 'attention_mask', 'labels'],
+        num_rows: 3984
+    })
+})
+Aspecto: limpieza
+Texto: En cuanto a la comida, bien pero nada exclusivo ni sorprendente.
+Aux: No hay evidencia suficiente para el aspecto limpieza.
